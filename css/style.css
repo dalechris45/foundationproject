@@ -1,0 +1,154 @@
+::root{
+    --primary-color:#fff2b0;
+    --secondary-color:#ffd700;
+}
+
+*{
+
+    font-family: "Orbitron" ;
+    /* font-family: "Rajdhani"; */
+    font-weight: 300;
+    letter-spacing: 1.2px;
+
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    /* color:yellow; */
+   
+}
+
+/* start navbar */
+.navbs{
+    background:linear-gradient(45deg,rgba(255, 230, 230, 0.5),#fff);
+}
+
+/* end navbar */
+
+/* start banner */
+.banners{
+    height:100vh;
+    background: linear-gradient(rgba(255, 255, 255, 0.5),rgba(0, 0, 0, 0.8)),  url(../libs/img/bannerimg.jpg);
+    background-attachment: fixed;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* z-index: 1; */
+    
+}
+
+.banners::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5) 0%, #ffffff 100%);
+    clip-path: polygon(0 55%, 100% 95%, 100% 100%, 0% 102%);
+}
+
+.banners .banner-contents{
+    color:#fff;
+
+    position:absolute;
+    left: 50%;
+    top: 50%;
+    transform:translate(-50%,-50%);
+
+
+}
+.banners .banner-contents>h4{
+        background: radial-gradient(circle at center, #0a0a12, #000000);
+
+    background-clip: text;
+    color: var(--primary-color);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: text;
+    background-size:600% 600%;
+
+     text-shadow:
+         0 0 8px  #fff2b0,
+        0 0 20px #ffd700,
+        0 0 40px #ffcc33,
+        0 0 80px #ffb700,
+        0 0 160px rgba(255, 215, 0, 0.9);
+
+        will-change: transform;
+
+    animation: bannertextanni 4s infinite linear;
+}
+
+@keyframes bannertextanni{
+
+     from {
+        text-shadow:
+            0 0 6px  #fff2b0,
+            0 0 20px #ffd700,
+            0 0 40px #ffcc33,
+            0 0 80px #ffb700;
+    }
+    to {
+        text-shadow:
+            0 0 12px #fffbe6,
+            0 0 40px #ffd700,
+            0 0 80px #ffcc33,
+            0 0 160px #ffb700;
+    }
+
+}
+
+.banner-contents > p{
+    /* width:80%; */
+    
+        will-change: transform;
+    position:relative;
+}
+
+.banner-contents > p::before,.banner-contents > p::after{
+    content:"";
+    width:25%;
+    height:100%;
+
+    clip-path: polygon(100% 100%, 100% 49%, 100% 0, 85% 0, 11% 13%, 37% 52%, 7% 85%, 75% 100%);
+
+    position:absolute;
+    left:75%;
+    top:0;
+
+    mix-blend-mode: multiply;
+
+    transform:skew(45deg);
+
+
+    z-index: -1;
+
+}
+
+.banner-contents > p::before{ 
+    background:#ffb700;
+    opacity:0.9;
+    z-index:-1;
+
+}
+
+.banner-contents > p::after{
+    top:45%;
+    background:#fff2b0;
+    opacity:0.5;
+    top:5px;
+    z-index:-1;
+
+}
+
+
+/* end banner */
+
+.projectsections{
+     background: #ffffff;
+     position:relative;
+
+}
+
